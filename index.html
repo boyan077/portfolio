@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Боян Илиев</title>
+    <meta name="description" content="Професионално уеб портфолио с модерен тъмен дизайн и анимации.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="cursor-glow"></div>
+    <div id="noise-overlay"></div>
+
+    <nav class="navbar">
+        <div class="logo">Боян Илиев<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Начало</a></li>
+            <li><a href="#about">За Мен</a></li>
+            <li><a href="#projects">Проекти</a></li>
+            <li><a href="#contact">Контакти</a></li>
+        </ul>
+        <div class="hamburger">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero-section hidden">
+            <div class="hero-content">
+                <h2 class="subtitle">Здравей, аз съм Боян Илиев</h2>
+                <h1 class="title">Твоят Истински<br><span class="gradient-text">Уеб Програмист</span></h1>
+                <p class="description">Създавам спиращи дъха дигитални преживявания с фокус върху дизайн,
+                    производителност и иновации.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary-btn">Виж Проектите</a>
+                    <a href="#contact" class="btn secondary-btn">Свържи се с мен</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <!-- <span class="scroll-text">Скролни надолу</span> -->
+            </div>
+        </section>
+
+        <section id="about" class="about-section hidden">
+            <h2 class="section-title">За Мен<span class="dot">.</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Аз съм страстен разработчик с око за детайлите. Обичам да превръщам сложни идеи в красиви,
+                        интуитивни и функционални уебсайтове.</p>
+                    <p>Моят подход съчетава модерен дизайн с безупречен код, за да гарантирам, че всеки проект е не само
+                        визуално зашеметяващ, но и технически съвършен.</p>
+                    <div class="skills">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">UI/UX Дизайн</span>
+
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <!-- Placeholder for a geometric abstract shape instead of my image -->
+                        <div class="abstract-shape"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section hidden">
+            <h2 class="section-title">Избрани Проекти<span class="dot">.</span></h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img bg-grad-2"></div>
+                    <div class="project-info">
+                        <h3>Корпоративен Уебсайт</h3>
+                        <p>Динамичен и представителен сайт за ресторант с фокус върху клиентите.</p>
+                        <a href="https://boyan077.github.io/restaurant/" class="project-link" target="_blank">Към
+                            проекта &rarr;</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img bg-grad-3"></div>
+                    <div class="project-info">
+                        <h3>Web Приложение</h3>
+                        <p>Интерактивно приложение свързано с вашия Spotify акаунт. В приложението може да променяте
+                            песните, с жестове.</p>
+                        <a href="https://boyan077.github.io/" class="project-link" target="_blank">Към проекта
+                            &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img bg-grad-1"></div>
+                    <div class="project-info">
+                        <h3>И още други в моят GitHub профил</h3>
+                        <p>Проекти от мен, създадени за учене и за забавление, с интерес и желание за развитие.</p>
+                        <a href="https://github.com/boyan077" class="project-link">Към GitHub &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section hidden">
+            <div class="contact-container">
+                <h2 class="section-title">Нека започнем<br>проекта заедно<span class="dot">.</span></h2>
+                <p class="contact-desc">Имаш идея? Ще се радвам да я обсъдим и да я превърнем в реалност.</p>
+
+                <form class="contact-form">
+                    <div class="input-group">
+                        <input type="text" id="name" required placeholder="Твоето Име">
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder="Твоят Имейл">
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" rows="5" required placeholder="За какво става въпрос?"></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn submit-btn">Изпрати Съобщение</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=100012467836493" target="_blank"
+                    title="Facebook">Facebook</a>
+                <a href="https://www.linkedin.com/in/boyan-iliev" target="_blank" title="LinkedIn">LinkedIn</a>
+                <a href="https://github.com/boyan077" target="_blank" title="GitHub">GitHub</a>
+            </div>
+            <p>&copy; 2026 Моето Портфолио. Създадено с дизайн и страст.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
